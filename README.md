@@ -11,28 +11,19 @@
 
 ### Overview
 
-This repository contains Python solutions for the Week 6 Programming Portfolio exercises. Each program takes user input and demonstrates functions, string manipulation, loops, and basic encryption techniques.
+This repository contains Python solutions for the Week 6 Programming Portfolio exercises. 
 
 ## Programs Included
 
-1. **Binary Converter**  
-   Accepts a positive integer and returns its binary (base 2) representation using Python's built-in `bin()` function.
+In this project, I built programs to:
 
-2. **Factor Finder**  
-   Accepts an integer and returns a list of all its positive factors.
-
-3. **Prime Number Checker**  
-   Determines whether a given integer is a prime number and returns `True` or `False`.
-
-4. **Simple Message Obfuscation**  
-   Encrypts a message by removing all spaces and reversing the resulting string.
-
-5. **Interval Encryption**  
-   Generates a random interval between 2 and 20, spaces out the characters of a message accordingly, and fills the gaps with random lowercase letters. Returns both the encrypted message and the interval used.
-
-6. **Interval Decryption**  
-   Decrypts a message encoded by Program 5 using the encrypted text and the interval value.
-
+- Convert a positive number into binary (1s and 0s)
+- Find all the positive factors of a number
+- Check if a number is a prime number or not
+- Hide a message by removing spaces and reversing the text
+- Encrypt a message by spacing out the letters and filling the gaps with random letters
+- Decrypt the hidden message back to normal using the gap number
+  
 ## Author
 **Name:** Smriti Shrestha  
 **College:** The British College  
